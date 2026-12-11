@@ -1,6 +1,235 @@
-# Drivion releases
+<div align="center">
 
-Installer and update packages for Drivion. The application reads this repository's
-releases anonymously; no credentials are shipped in the client.
+<img src="docs/img/logo.png" width="128" alt="Drivion 로고">
 
-Application source is not hosted here.
+# Drivion
+
+**Windows 드라이버를 한 번에 관리하는 프로그램**
+
+설치된 드라이버를 검사하고, 백업하고, 최신 버전으로 되돌립니다.<br>
+설치는 한 번, 관리자는 관리자 권한을 요구하지 않습니다.
+
+[![최신 버전](https://img.shields.io/github/v/release/spoispoi1235-on/drivion-releases?style=for-the-badge&label=%EC%B5%9C%EC%8B%A0%20%EB%B2%84%EC%A0%84&color=2b6cb0)](https://github.com/spoispoi1235-on/drivion-releases/releases/latest)
+[![다운로드](https://img.shields.io/github/downloads/spoispoi1235-on/drivion-releases/total?style=for-the-badge&label=%EB%88%84%EC%A0%81%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&color=38a169)](https://github.com/spoispoi1235-on/drivion-releases/releases)
+[![플랫폼](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078d4?style=for-the-badge&logo=windows)](https://github.com/spoispoi1235-on/drivion-releases/releases/latest)
+
+**[⬇ 최신 버전 다운로드](https://github.com/spoispoi1235-on/drivion-releases/releases/latest)**
+
+</div>
+
+---
+
+## 목차
+
+- [소개](#소개)
+- [주요 기능](#주요-기능)
+- [화면](#화면)
+- [설치 방법](#설치-방법)
+- [정품 인증](#정품-인증)
+- [자동 업데이트](#자동-업데이트)
+- [시스템 요구 사항](#시스템-요구-사항)
+- [자주 묻는 질문](#자주-묻는-질문)
+- [문의](#문의)
+
+---
+
+## 소개
+
+Windows에는 그래픽 카드, 칩셋, 네트워크, 사운드, 저장 장치 등 수십 개의 드라이버가 설치되어 있습니다.
+드라이버가 오래되면 화면이 깜빡이거나, 게임이 끊기거나, 절전에서 깨어나지 않는 문제가 생깁니다.
+
+Drivion은 이 드라이버들을 **한 화면에서** 검사하고 관리합니다.
+드라이버를 직접 찾아 제조사 사이트를 돌아다닐 필요가 없습니다.
+
+> 이 저장소는 **배포 전용**입니다. 설치 파일과 업데이트 피드만 올라가며, 프로그램 소스는 포함되지 않습니다.
+
+---
+
+## 주요 기능
+
+| 기능 | 설명 |
+| :--- | :--- |
+| **드라이버 검사** | 설치된 드라이버의 버전을 최신 버전과 비교해 한눈에 보여줍니다. |
+| **원클릭 업데이트** | 오래된 드라이버를 선택해 한 번에 최신 버전으로 갱신합니다. |
+| **드라이버 백업** | 현재 드라이버를 파일로 저장해 두고, 문제가 생기면 즉시 되돌립니다. |
+| **하드웨어 정보** | CPU, GPU, 메모리, 저장 장치 사양을 한 화면에 정리합니다. |
+| **업데이트 기록** | 언제 어떤 드라이버를 바꿨는지 기록으로 남겨 문제 원인을 추적합니다. |
+| **자동 업데이트** | 새 버전이 나오면 백그라운드에서 받아 두고, 다음 실행 때 조용히 적용합니다. |
+
+---
+
+## 화면
+
+<div align="center">
+
+### 대시보드
+PC 상태와 검사 결과를 한눈에 확인합니다.
+
+<img src="docs/img/dashboard.png" width="820" alt="Drivion 대시보드 화면">
+
+### 정품 인증
+정품 키를 등록하고 라이선스 상태를 확인합니다.
+
+<img src="docs/img/license.png" width="820" alt="Drivion 정품 인증 화면">
+
+### 설정
+테마, 업데이트 채널, 프로그램 정보를 관리합니다.
+
+<img src="docs/img/settings.png" width="820" alt="Drivion 설정 화면">
+
+</div>
+
+---
+
+## 설치 방법
+
+### 1. 설치 프로그램 (권장)
+
+1. 위의 **[⬇ 최신 버전 다운로드]** 를 눌러 `Drivion-stable-Setup.exe`를 받습니다.
+2. 파일을 더블클릭합니다. 설치 위치는 `%LOCALAPPDATA%\Drivion`이며 관리자 권한을 요구하지 않습니다.
+3. 설치가 끝나면 Drivion이 자동으로 실행되고 시작 메뉴에 등록됩니다.
+
+> **"Windows의 PC 보호"** 경고가 뜨면 **추가 정보 → 실행**을 누르세요.
+> 서명 인증서가 아직 적용되지 않은 빌드에서 나타나는 정상적인 안내입니다.
+
+### 2. 포터블 (설치 없이 사용)
+
+`Drivion-stable-Portable.zip`을 받아 원하는 폴더에 풀고 `Drivion.exe`를 실행합니다.
+USB에 담아 다닐 수 있고, 레지스트리에 아무것도 남기지 않습니다.
+
+### 제거
+
+**설정 → 앱 → Drivion → 제거** 를 누르면 프로그램과 함께 다음 항목이 모두 삭제됩니다.
+
+- 설정 파일과 라이선스 정보
+- 로그와 캐시
+- 시작 메뉴 바로가기와 제거 항목
+
+> 제거 후 `%LOCALAPPDATA%` 에 아무것도 남지 않는 것을 확인했습니다.
+
+---
+
+## 정품 인증
+
+Drivion은 **구매 시 발급받은 정품 키**로 인증합니다.
+
+1. 프로그램 왼쪽 메뉴에서 **정품 인증**을 엽니다.
+2. 받은 키(`DRV-XXXX-XXXX-XXXX-XXXX-XXXX` 형식)를 입력합니다.
+3. **인증하기**를 누르면 즉시 적용됩니다.
+
+| 항목 | 내용 |
+| :--- | :--- |
+| 인증 단위 | 키 1개 = PC 1대 (최초 인증 시 해당 PC에 고정) |
+| 유효 기간 | 구매한 상품에 따름 (무기한 또는 기간제) |
+| 재설치 | 같은 PC라면 이전 키를 그대로 다시 사용할 수 있습니다. |
+| PC 교체 | 기존 PC에서 **인증 해제** 후 새 PC에서 인증하세요. |
+
+> 인증 시 접속한 **IP 주소가 판매자에게 기록**됩니다. 이는 부정 사용을 막기 위한 최소한의 정보이며,
+> 이름·이메일 등 개인 식별 정보는 수집하지 않습니다.
+
+### 체험판
+
+키 없이도 **체험판**으로 먼저 사용해 볼 수 있습니다. 체험 기간이 끝나면 정품 인증을 안내합니다.
+
+---
+
+## 자동 업데이트
+
+Drivion은 실행할 때마다 이 저장소의 릴리스 피드를 확인합니다.
+
+```
+%LOCALAPPDATA%\Drivion\current\
+```
+
+- 새 버전이 있으면 우측 상단에 알림이 표시되고, 사용자가 승인하면 내려받아 적용합니다.
+- 업데이트 파일은 **전체 패키지**이므로 별도 런타임 설치가 필요 없습니다.
+- 네트워크가 끊겨 있거나 서버가 응답하지 않아도 프로그램은 정상 실행됩니다.
+
+---
+
+## 시스템 요구 사항
+
+| 항목 | 최소 사양 | 권장 사양 |
+| :--- | :--- | :--- |
+| 운영 체제 | Windows 10 (1809 이상) x64 | Windows 11 x64 |
+| 프로세서 | 1 GHz, 2코어 | 2 GHz, 4코어 이상 |
+| 메모리 | 4 GB | 8 GB 이상 |
+| 저장 공간 | 400 MB | 1 GB 이상 |
+| 런타임 | **설치 불필요** (.NET 8 자체 포함) | — |
+| 권한 | 일반 사용자 (`asInvoker`) | — |
+
+---
+
+## 자주 묻는 질문
+
+<details>
+<summary><b>설치할 때 관리자 권한을 요구하지 않는 이유는 무엇인가요?</b></summary>
+
+Drivion은 드라이버 파일을 직접 시스템 폴더에 쓰지 않습니다. 검사·백업·다운로드는 일반 사용자 권한으로
+가능하며, 실제 드라이버 설치가 필요한 순간에만 Windows가 권한을 요청합니다.
+덕분에 회사 PC처럼 권한이 제한된 환경에서도 설치할 수 있습니다.
+
+</details>
+
+<details>
+<summary><b>다른 PC에서 같은 키를 쓸 수 있나요?</b></summary>
+
+아니요. 키는 최초 인증한 PC에 고정됩니다. PC를 교체했다면 기존 PC에서 **인증 해제**를 먼저 하세요.
+
+</details>
+
+<details>
+<summary><b>인터넷 없이도 쓸 수 있나요?</b></summary>
+
+드라이버 검사와 업데이트에는 인터넷이 필요합니다. 다만 이미 인증된 라이선스는 **14일간 오프라인**으로도
+유지되며, 그 이후에는 서버 확인을 위해 한 번 연결해야 합니다.
+프로그램 자체는 네트워크가 없어도 실행됩니다.
+
+</details>
+
+<details>
+<summary><b>백업한 드라이버는 어디에 저장되나요?</b></summary>
+
+`%LOCALAPPDATA%\DrivionData\cache` 아래에 저장됩니다. 제거할 때 함께 삭제되므로, 필요하면 미리 다른 곳으로
+복사해 두세요.
+
+</details>
+
+<details>
+<summary><b>"Windows의 PC 보호" 경고가 뜹니다.</b></summary>
+
+아직 코드 서명 인증서가 적용되지 않은 빌드에서 나오는 안내입니다.
+**추가 정보 → 실행**을 누르면 정상적으로 설치됩니다.
+파일의 무결성은 릴리스마다 공개하는 SHA-256 해시로 확인할 수 있습니다.
+
+</details>
+
+<details>
+<summary><b>업데이트가 자동으로 설치되나요?</b></summary>
+
+아니요. 새 버전이 있으면 **알림만** 표시하고, 실제 설치는 사용자가 승인할 때 진행합니다.
+원하지 않으면 **설정 → 시작할 때 업데이트 확인**을 끄면 됩니다.
+
+</details>
+
+---
+
+## 문의
+
+- **버그 신고 / 기능 제안**: [Issues](https://github.com/spoispoi1235-on/drivion-releases/issues)
+- **정품 키 / 결제 문의**: 구매하신 판매처로 연락해 주세요.
+- **오류 보고 시**: `설정 → 로그 폴더 열기` 에서 로그 파일을 함께 첨부해 주시면 빠르게 확인할 수 있습니다.
+
+---
+
+<div align="center">
+
+<sub>
+
+**Drivion** · Windows 드라이버 관리 프로그램
+
+본 저장소는 배포 전용이며 프로그램 소스는 포함하지 않습니다.
+
+</sub>
+
+</div>
